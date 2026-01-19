@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" id='pole'>
+    <input type="submit" value="Sprawdź" onclick="sprawdz()">
+    <div id="result"></div>
+    <script>
+        const sprawdz =() => {
+            const liczba = document.getElementById('pole').value
+            if(liczba)console.log(liczba-2)
+            else console.log('podano nie liczbe')
+            const result = document.getElementById('result')
+            result.innerHTML=liczba 
+        }
+    </script>
+</body>
+</html>
